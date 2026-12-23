@@ -3,7 +3,7 @@ import time
 
 logging.basicConfig(
     level = logging.WARNING,
-    format = "%(asctime)s %(levelname)s %(message)",
+    format = "%(asctime)s: %(levelname)s: %(message)s",
     filename= 'a.log',
     filemode='w'
 )
