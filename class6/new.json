@@ -1,6 +1,14 @@
-{
-    "name":"Bob",
-    "age":30,
-    "skills":["python","ML"],
-    "job_status": "unemployed"
-}
+[
+    {
+        "Roll": 49,
+        "Name": "Ram"
+    },
+    {
+        "Roll": 50,
+        "Name": "Pratik"
+    },
+    {
+        "Roll": 51,
+        "Name": "Pratik"
+    }
+]
